@@ -1,0 +1,2656 @@
+[
+  {
+    "id": 1,
+    "name": "Algeria",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 1,
+        "name": "Adrar",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 2,
+        "name": "Chlef",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 3,
+        "name": "Laghouat",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 4,
+        "name": "Oum El Bouaghi",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 5,
+        "name": "Batna",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 6,
+        "name": "Bejaia",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 7,
+        "name": "Biskra",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 8,
+        "name": "Bechar",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 9,
+        "name": "Blida",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 10,
+        "name": "Bouira",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 11,
+        "name": "Tamanrasset",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 12,
+        "name": "Tebessa",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 13,
+        "name": "Tlemcen",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 14,
+        "name": "Tiaret",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 15,
+        "name": "Tizi Ouzou",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 16,
+        "name": "Algiers",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 17,
+        "name": "Djelfa",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 18,
+        "name": "Jijel",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 19,
+        "name": "Setif",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 20,
+        "name": "Saida",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 21,
+        "name": "Skikda",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 22,
+        "name": "Sidi Bel Abbes",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 23,
+        "name": "Annaba",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 24,
+        "name": "Guelma",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 25,
+        "name": "Constantine",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 26,
+        "name": "Medea",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 27,
+        "name": "Mostaganem",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 28,
+        "name": "M'sila",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 29,
+        "name": "Mascara",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 30,
+        "name": "Ouargla",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 31,
+        "name": "Oran",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 32,
+        "name": "El Bayadh",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 33,
+        "name": "Illizi",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 34,
+        "name": "Bordj Bou Arreridj",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 35,
+        "name": "Boumerdes",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 36,
+        "name": "El Tarf",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 37,
+        "name": "Tindouf",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 38,
+        "name": "Tissemsilt",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 39,
+        "name": "El Oued",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 40,
+        "name": "Khenchela",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 41,
+        "name": "Souk Ahras",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 42,
+        "name": "Tipaza",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 43,
+        "name": "Mila",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 44,
+        "name": "Ain Defla",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 45,
+        "name": "Naama",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 46,
+        "name": "Ain Temouchent",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 47,
+        "name": "Ghardaia",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 48,
+        "name": "Relizane",
+        "country": 1,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bahrain",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 49,
+        "name": "Central",
+        "country": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 50,
+        "name": "Northern",
+        "country": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 51,
+        "name": "Southern",
+        "country": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 52,
+        "name": "Western",
+        "country": 2,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 53,
+        "name": "Muharraq",
+        "country": 2,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Comoros",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 54,
+        "name": "Grande Comore",
+        "country": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 55,
+        "name": "Anjouan",
+        "country": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 56,
+        "name": "Mohéli",
+        "country": 3,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 57,
+        "name": "Mayotte",
+        "country": 3,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Djibouti",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 58,
+        "name": "Arta",
+        "country": 4,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 59,
+        "name": "Dikhil",
+        "country": 4,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 60,
+        "name": "Djibouti",
+        "country": 4,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 61,
+        "name": "Obock",
+        "country": 4,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 62,
+        "name": "Tadjourah",
+        "country": 4,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Egypt",
+    "created_at": null,
+    "updated_at": "2025-12-19T18:00:52.000000Z",
+    "states": [
+      {
+        "id": 63,
+        "name": "Alexandria",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 64,
+        "name": "Aswan",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 65,
+        "name": "Asyut",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 66,
+        "name": "Beheira",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 67,
+        "name": "Beni Suef",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 68,
+        "name": "Cairo",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 69,
+        "name": "Dakahlia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 70,
+        "name": "Damietta",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 71,
+        "name": "Faiyum",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 72,
+        "name": "Gharbia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 73,
+        "name": "Giza",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 74,
+        "name": "Helwan",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 75,
+        "name": "Ismailia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 76,
+        "name": "Kafr El-Sheikh",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 77,
+        "name": "Luxor",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 78,
+        "name": "Marsa Matruh",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 79,
+        "name": "Minya",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 80,
+        "name": "Monufia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 81,
+        "name": "New Valley",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 82,
+        "name": "North Sinai",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 83,
+        "name": "Port Said",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 84,
+        "name": "Qalyubia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 85,
+        "name": "Qena",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 86,
+        "name": "Red Sea",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 87,
+        "name": "Sharqia",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 88,
+        "name": "Sohag",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 89,
+        "name": "South Sinai",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 90,
+        "name": "Suez",
+        "country": 5,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Iraq",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 91,
+        "name": "Al Anbar",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 92,
+        "name": "Al Basra",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 93,
+        "name": "Al Muthanna",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 94,
+        "name": "Al Qadisiyah",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 95,
+        "name": "An Najaf",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 96,
+        "name": "Arbil",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 97,
+        "name": "As Sulaymaniyah",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 98,
+        "name": "At Tamim",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 99,
+        "name": "Baghdad",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 100,
+        "name": "Babil",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 101,
+        "name": "Dahuk",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 102,
+        "name": "Dhi Qar",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 103,
+        "name": "Diyala",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 104,
+        "name": "Karbala",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 105,
+        "name": "Maysan",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 106,
+        "name": "Nineveh",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 107,
+        "name": "Salah ad-Din",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 108,
+        "name": "Wasit",
+        "country": 6,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Jordan",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 109,
+        "name": "Ajloun",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 110,
+        "name": "Aqaba",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 111,
+        "name": "Balqa",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 112,
+        "name": "Irbid",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 113,
+        "name": "Jarash",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 114,
+        "name": "Karak",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 115,
+        "name": "Ma'an",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 116,
+        "name": "Madaba",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 117,
+        "name": "Mafraq",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 118,
+        "name": "Amman",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 119,
+        "name": "Zarqa",
+        "country": 7,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Kuwait",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 120,
+        "name": "Al Ahmadi",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 121,
+        "name": "Al Farwaniya",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 122,
+        "name": "Al Jahra",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 123,
+        "name": "Capital",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 124,
+        "name": "Hawalli",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 125,
+        "name": "Mubarak Al-Kabeer",
+        "country": 8,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Lebanon",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 126,
+        "name": "Akkar",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 127,
+        "name": "Baalbek-Hermel",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 128,
+        "name": "Bekaa",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 129,
+        "name": "Beirut",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 130,
+        "name": "Mount Lebanon",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 131,
+        "name": "North",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 132,
+        "name": "South",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 133,
+        "name": "Nabatieh",
+        "country": 9,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Libya",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 134,
+        "name": "Al Jabal al Akhdar",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 135,
+        "name": "Al Jufra",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 136,
+        "name": "Al Kufra",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 137,
+        "name": "Al Marj",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 138,
+        "name": "Al Wahat",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 139,
+        "name": "Benghazi",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 140,
+        "name": "Derna",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 141,
+        "name": "Misrata",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 142,
+        "name": "Murzuq",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 143,
+        "name": "Sabha",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 144,
+        "name": "Sirt",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 145,
+        "name": "Tarabulus",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 146,
+        "name": "Wadi al Hayat",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 147,
+        "name": "Zuwarah",
+        "country": 10,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Mauritania",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 148,
+        "name": "Adrar",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 149,
+        "name": "Assaba",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 150,
+        "name": "Brakna",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 151,
+        "name": "Dakhlet Nouadhibou",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 152,
+        "name": "Gorgol",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 153,
+        "name": "Guidimaka",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 154,
+        "name": "Hodh El Gharbia",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 155,
+        "name": "Hodh Ech Chargui",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 156,
+        "name": "Inchiri",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 157,
+        "name": "Nouakchott",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 158,
+        "name": "Tagant",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 159,
+        "name": "Tiris Zemmour",
+        "country": 11,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Morocco",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 160,
+        "name": "Agadir",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 161,
+        "name": "Al Hoceima",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 162,
+        "name": "Azilal",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 163,
+        "name": "Beni Mellal",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 164,
+        "name": "Benslimane",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 165,
+        "name": "Boulemane",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 166,
+        "name": "Casablanca",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 167,
+        "name": "Chefchaouen",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 168,
+        "name": "Chichaoua",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 169,
+        "name": "Chtouka Ait Baha",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 170,
+        "name": "Essaouira",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 171,
+        "name": "Fahs Anjra",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 172,
+        "name": "Fez",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 173,
+        "name": "Figuig",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 174,
+        "name": "Guelmim",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 175,
+        "name": "Hay Hassani",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 176,
+        "name": "Ifrane",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 177,
+        "name": "Inezgane Ait Melloul",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 178,
+        "name": "Jerada",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 179,
+        "name": "Kelaat Sraghna",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 180,
+        "name": "Kenitra",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 181,
+        "name": "Khemisset",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 182,
+        "name": "Khénifra",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 183,
+        "name": "Khouribga",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 184,
+        "name": "Larache",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 185,
+        "name": "Marrakesh",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 186,
+        "name": "Meknes",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 187,
+        "name": "Midelt",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 188,
+        "name": "Mohammedia",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 189,
+        "name": "Moulay Yacoub",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 190,
+        "name": "Nador",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 191,
+        "name": "Ouarzazate",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 192,
+        "name": "Ouazzane",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 193,
+        "name": "Oued Ed-Dahab Lagouira",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 194,
+        "name": "Oujda",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 195,
+        "name": "Rabat",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 196,
+        "name": "Rissani",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 197,
+        "name": "Safi",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 198,
+        "name": "Salé",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 199,
+        "name": "Sefrou",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 200,
+        "name": "Settat",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 201,
+        "name": "Sidi Bennour",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 202,
+        "name": "Sidi Ifni",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 203,
+        "name": "Sidi Slimane",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 204,
+        "name": "Souk Larbaa",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 205,
+        "name": "Tarfaya",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 206,
+        "name": "Taza",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 207,
+        "name": "Tetouan",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 208,
+        "name": "Tiflet",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 209,
+        "name": "Tinghir",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 210,
+        "name": "Tiznit",
+        "country": 12,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Oman",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 211,
+        "name": "Ad Dakhiliyah",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 212,
+        "name": "Ad Dhahirah",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 213,
+        "name": "Al Batinah North",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 214,
+        "name": "Al Batinah South",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 215,
+        "name": "Al Buraimi",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 216,
+        "name": "Al Sharqiyah North",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 217,
+        "name": "Al Sharqiyah South",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 218,
+        "name": "Al Wusta",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 219,
+        "name": "Dhofar",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 220,
+        "name": "Muscat",
+        "country": 13,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Palestine",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 221,
+        "name": "Jenin",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 222,
+        "name": "Tubas",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 223,
+        "name": "Tulkarm",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 224,
+        "name": "Nablus",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 225,
+        "name": "Qalqilya",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 226,
+        "name": "Ramallah and Al-Bireh",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 227,
+        "name": "Jericho",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 228,
+        "name": "Jerusalem",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 229,
+        "name": "Bethlehem",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 230,
+        "name": "Hebron",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 231,
+        "name": "Gaza",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 232,
+        "name": "Khan Yunis",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 233,
+        "name": "Rafah",
+        "country": 14,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Qatar",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 234,
+        "name": "Ad Dawhah",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 235,
+        "name": "Al Khor",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 236,
+        "name": "Al Rayyan",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 237,
+        "name": "Al Wakrah",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 238,
+        "name": "Ash Shamal",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 239,
+        "name": "Ash Shihaniyah",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 240,
+        "name": "Az Za'ayin",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 241,
+        "name": "Doha",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 242,
+        "name": "Umm Salal",
+        "country": 15,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Saudi Arabia",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 243,
+        "name": "Al Bahah",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 244,
+        "name": "Al Jouf",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 245,
+        "name": "Al Qassim",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 246,
+        "name": "Eastern Province",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 247,
+        "name": "Ha'il",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 248,
+        "name": "Jizan",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 249,
+        "name": "Makkah",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 250,
+        "name": "Medina",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 251,
+        "name": "Najran",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 252,
+        "name": "Northern Borders",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 253,
+        "name": "Riyadh",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 254,
+        "name": "Southern Borders",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 255,
+        "name": "Tabuk",
+        "country": 16,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Somalia",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 256,
+        "name": "Awdal",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 257,
+        "name": "Bakool",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 258,
+        "name": "Banaadir",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 259,
+        "name": "Bari",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 260,
+        "name": "Bay",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 261,
+        "name": "Galgaduud",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 262,
+        "name": "Gedo",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 263,
+        "name": "Hiiraan",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 264,
+        "name": "Jubbada Hoose",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 265,
+        "name": "Jubbada Dhexe",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 266,
+        "name": "Laas Anod",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 267,
+        "name": "Lower Juba",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 268,
+        "name": "Middle Juba",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 269,
+        "name": "Mudug",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 270,
+        "name": "Nugaal",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 271,
+        "name": "Sanaag",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 272,
+        "name": "Shabeellaha Dhexe",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 273,
+        "name": "Shabeellaha Hoose",
+        "country": 17,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Sudan",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 274,
+        "name": "Al Bahr al Ahmar",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 275,
+        "name": "Al Gadarif",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 276,
+        "name": "Al Gezira",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 277,
+        "name": "Al Khartum",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 278,
+        "name": "Al Qadarif",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 279,
+        "name": "An Nil",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 280,
+        "name": "An Nil al Abyad",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 281,
+        "name": "An Nil al Azraq",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 282,
+        "name": "Ash Sharqiyah",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 283,
+        "name": "Kassala",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 284,
+        "name": "North Darfur",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 285,
+        "name": "North Kordofan",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 286,
+        "name": "Northern",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 287,
+        "name": "South Darfur",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 288,
+        "name": "South Kordofan",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 289,
+        "name": "West Darfur",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 290,
+        "name": "West Kordofan",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 291,
+        "name": "White Nile",
+        "country": 18,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Syria",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 292,
+        "name": "Aleppo",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 293,
+        "name": "Daraa",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 294,
+        "name": "Deir ez-Zor",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 295,
+        "name": "Hama",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 296,
+        "name": "Homs",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 297,
+        "name": "Idlib",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 298,
+        "name": "Latakia",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 299,
+        "name": "Quneitra",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 300,
+        "name": "Raqqa",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 301,
+        "name": "Rif Dimashq",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 302,
+        "name": "Sweida",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 303,
+        "name": "Tartus",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 304,
+        "name": "Damascus",
+        "country": 19,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Tunisia",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 305,
+        "name": "Ariana",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 306,
+        "name": "Ben Arous",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 307,
+        "name": "Beja",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 308,
+        "name": "Bizerte",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 309,
+        "name": "Djerba",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 310,
+        "name": "El Kef",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 311,
+        "name": "Gafsa",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 312,
+        "name": "Gabes",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 313,
+        "name": "Jendouba",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 314,
+        "name": "Kairouan",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 315,
+        "name": "Kasserine",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 316,
+        "name": "Kebili",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 317,
+        "name": "Mahdia",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 318,
+        "name": "Manouba",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 319,
+        "name": "Medenine",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 320,
+        "name": "Monastir",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 321,
+        "name": "Nabeul",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 322,
+        "name": "Sfax",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 323,
+        "name": "Sidi Bouzid",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 324,
+        "name": "Siliana",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 325,
+        "name": "Sousse",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 326,
+        "name": "Tataouine",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 327,
+        "name": "Tozeur",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 328,
+        "name": "Tunis",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 329,
+        "name": "Zaghouan",
+        "country": 20,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "United Arab Emirates",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 330,
+        "name": "Abu Dhabi",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 331,
+        "name": "Ajman",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 332,
+        "name": "Dubai",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 333,
+        "name": "Fujairah",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 334,
+        "name": "Ras al Khaimah",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 335,
+        "name": "Sharjah",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 336,
+        "name": "Umm al Quwain",
+        "country": 21,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Yemen",
+    "created_at": null,
+    "updated_at": null,
+    "states": [
+      {
+        "id": 337,
+        "name": "Abyan",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 338,
+        "name": "Aden",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 339,
+        "name": "Ad Dali",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 340,
+        "name": "Al Bayda",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 341,
+        "name": "Al Hudaydah",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 342,
+        "name": "Al Jawf",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 343,
+        "name": "Al Mahwit",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 344,
+        "name": "Al Marqab",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 345,
+        "name": "At Taiz",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 346,
+        "name": "Hadramawt",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 347,
+        "name": "Hajja",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 348,
+        "name": "Lahij",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 349,
+        "name": "Ma'rib",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 350,
+        "name": "Saba",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 351,
+        "name": "Shabwah",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 352,
+        "name": "Socotra",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 353,
+        "name": "Ibb",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      },
+      {
+        "id": 354,
+        "name": "Sanaa",
+        "country": 22,
+        "created_at": null,
+        "updated_at": null
+      }
+    ]
+  }
+]
